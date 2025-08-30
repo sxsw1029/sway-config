@@ -1,6 +1,4 @@
-# Dotfiles
-
-My dotfiles and desktop configurations.
+# My Sway desktop config
 
 ![screenshot](/screenshot.png)
 
