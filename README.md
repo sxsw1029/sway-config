@@ -1,4 +1,4 @@
-# My Sway desktop config
+# Sway desktop config
 
 - Window manager: sway
 - Bar: waybar
